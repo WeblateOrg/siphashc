@@ -17,7 +17,7 @@ test = [
   "pytest==9.2.0"
 ]
 package-lint = [
-  "abi3audit==0.0.26",
+  "abi3audit==0.0.27",
   "check-manifest==0.51",
   "check-wheel-contents==0.6.3",
   "pydistcheck==0.11.3",
